@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f0f0e8">
+<meta name="description" content="Adarsh Kumar Singh — Back Office Operations, Data Management, Documentation and Coordination.">
+<title>Adarsh Kumar Singh | Operations Portfolio</title>
+<style>
+:root{
+  --site-primary:#557c8b;--site-secondary:#e5e9df;--site-background:#f0f0e8;
+  --site-on-primary:#fff;--site-on-background:#303d3b;--surface:#faf9f3;
+  --muted:#68736e;--line:#d8ddd2;--accent:#8b7653;
+  --font:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:var(--font);background:var(--site-background);color:var(--site-on-background);transition:background .2s,color .2s}
+a{color:inherit;text-decoration:none}
+button,a{-webkit-tap-highlight-color:transparent}
+.nav-wrap{position:sticky;top:0;z-index:20;background:rgba(240,240,232,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{max-width:1160px;margin:auto;padding:17px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.04em}
+.brand-mark{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:var(--accent);color:white;font-size:14px}
+.nav-links{display:flex;align-items:center;gap:24px;font-size:13px;color:var(--muted)}
+.nav-links a:hover{color:var(--site-on-background)}
+.nav-cta{background:var(--site-primary);color:white!important;padding:10px 15px;border-radius:999px;font-weight:650}
+.menu-toggle{display:none;border:1px solid var(--line);background:var(--surface);color:var(--site-on-background);border-radius:10px;padding:9px 12px;font-size:18px}
+main{max-width:1160px;margin:auto;padding:0 28px 70px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;padding:92px 0 80px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.eyebrow:before{content:"";width:25px;height:2px;background:var(--accent)}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(42px,6.2vw,76px);letter-spacing:-.065em;line-height:.99;margin:22px 0 24px;max-width:700px}
+h1 span{color:var(--accent)}
+.hero-copy{font-size:17px;line-height:1.8;color:var(--muted);max-width:610px;margin-bottom:28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 19px;border:1px solid var(--accent);border-radius:999px;font-size:13px;font-weight:750;transition:transform .2s,background .2s;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:white}
+.btn-secondary{color:var(--site-on-background);border-color:var(--line);background:var(--surface)}
+.hero-card{position:relative;padding:30px;background:linear-gradient(145deg,#dce9df 0%,#e5e8d8 55%,#e0e8e7 100%);color:#303d3b;border:1px solid #d0d9d0;border-radius:28px;min-height:390px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:0 25px 70px rgba(57,77,62,.12)}
+.hero-card:after{content:"";position:absolute;width:270px;height:270px;right:-85px;top:-75px;border:1px solid rgba(255,255,255,.18);border-radius:50%;box-shadow:0 0 0 32px rgba(255,255,255,.04),0 0 0 66px rgba(255,255,255,.03);pointer-events:none}
+.card-top{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#5f716e}
+.card-avatar{width:82px;height:82px;border-radius:24px;display:grid;place-items:center;background:#557c8b;color:white;font-size:28px;font-weight:850;letter-spacing:-.08em;margin:44px 0 22px;box-shadow:0 10px 35px rgba(85,124,139,.18)}
+.hero-card h2{font-size:30px;letter-spacing:-.05em;line-height:1.1;margin-bottom:12px}
+.hero-card p{color:#586a6e;line-height:1.6;font-size:13px;max-width:330px;margin:0}
+.card-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.pill{border:1px solid rgba(55,77,78,.2);border-radius:999px;padding:8px 11px;font-size:11px;color:#425b60}
+.section{padding:76px 24px;margin:0 -24px;border-top:1px solid var(--line);border-radius:22px}
+.section:nth-of-type(odd){background:#e4ebe3}
+.section:nth-of-type(even){background:#f0eee2}
+.section#approach{background:#e3e9df}.section#experience{background:#e5ece6}
+.section#tools{background:#e9e9dc}.section#projects{background:#e6ece8}
+.section#education{background:#e8ebe2}.section#certifications{background:#f0eee2}
+.section#contact{background:transparent}
+.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:32px}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.15em;font-weight:800;color:var(--muted);margin-bottom:13px}
+h2.section-title{font-size:clamp(30px,4vw,46px);letter-spacing:-.055em;line-height:1.08;margin-bottom:0;max-width:660px}
+.section-intro{color:var(--muted);line-height:1.75;max-width:390px;font-size:14px;margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.skill-card{background:linear-gradient(145deg,#fbfaf3,#e2ebe3);border:1px solid #d2ddd3;border-radius:19px;padding:24px;min-height:210px;transition:transform .22s,border-color .22s,box-shadow .22s}
+.skill-card:hover,.project:hover{transform:translateY(-5px);border-color:#4d8d9d;box-shadow:0 18px 40px rgba(0,0,0,.12)}
+.number{width:38px;height:38px;border-radius:12px;background:#dce9df;color:#426e60;display:grid;place-items:center;font-weight:850;font-size:12px;margin-bottom:26px}
+.skill-card h3{font-size:17px;letter-spacing:-.025em;margin-bottom:10px}
+.skill-card p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+.workflow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:steps}
+.step{padding:20px 16px;border-top:2px solid var(--accent);background:linear-gradient(155deg,#f9f8f0,#e0e9df);border-radius:0 0 14px 14px}
+.step:before{counter-increment:steps;content:"0" counter(steps);display:block;color:var(--muted);font-size:11px;font-weight:800;margin-bottom:24px}
+.step h3{font-size:14px;margin-bottom:8px}.step p{color:var(--muted);font-size:12px;line-height:1.65;margin:0}
+.experience{display:grid;grid-template-columns:220px 1fr;gap:34px;padding:28px 0;border-bottom:1px solid var(--line)}
+.experience:first-of-type{border-top:1px solid var(--line)}
+.exp-date{font-size:12px;color:var(--muted);line-height:1.7}
+.exp-role{font-size:20px;letter-spacing:-.035em;font-weight:800;margin-bottom:5px}
+.exp-company{color:var(--muted);font-size:13px;margin-bottom:15px}
+.exp-list{margin:0;padding-left:18px;color:var(--muted);font-size:13px;line-height:1.9}
+.tags{display:flex;flex-wrap:wrap;gap:9px}
+.tag{border:1px solid #d4ddd3;background:#f8f8f0;border-radius:999px;padding:11px 15px;font-size:12px;font-weight:650}
+.tag:nth-child(3n+2){background:#e5ebe0;border-color:#d2dccd}.tag:nth-child(3n){background:#e5ebe9;border-color:#d0ded9}
+.tag:hover{background:#dce9df;border-color:var(--accent)}
+.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.project{background:linear-gradient(145deg,#f8f8ef,#e4e9df);border:1px solid #d6ddd0;border-radius:20px;padding:28px;transition:transform .22s,border-color .22s,box-shadow .22s}
+.project:nth-child(2){background:linear-gradient(145deg,#f8f8f0,#e0eae7);border-color:#d0ded8}
+.project-type{font-size:10px;color:var(--muted);letter-spacing:.13em;text-transform:uppercase;font-weight:800;margin-bottom:20px}
+.project h3{font-size:21px;letter-spacing:-.04em;margin-bottom:12px}
+.project p{font-size:13px;line-height:1.8;color:var(--muted);margin-bottom:20px}
+.mini-tags{display:flex;flex-wrap:wrap;gap:7px}.mini-tags span{background:#dfe9df;color:#426b5d;border-radius:7px;padding:7px 9px;font-size:10px;font-weight:750}
+.contact-panel{background:linear-gradient(125deg,#d6e7df 0%,#e2e8d9 52%,#e1e9e7 100%);color:#303d3b;border:1px solid #d0d9d0;border-radius:28px;padding:clamp(28px,6vw,62px);display:grid;grid-template-columns:1fr .8fr;gap:40px;align-items:center;box-shadow:0 25px 70px rgba(57,77,62,.12)}
+.contact-panel h2{font-size:clamp(32px,4.5vw,54px);letter-spacing:-.06em;line-height:1.05;margin-bottom:18px}
+.contact-panel p{color:#586a6e;font-size:14px;line-height:1.8;max-width:470px;margin:0}
+.contact-links{display:flex;flex-direction:column;gap:12px}
+.contact-link{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:16px 18px;border:1px solid rgba(55,77,78,.2);border-radius:14px;font-size:13px;overflow-wrap:anywhere}
+.contact-link strong{font-size:11px;color:#586a6e;text-transform:uppercase;letter-spacing:.08em}
+.contact-link:hover{background:rgba(255,255,255,.45);border-color:var(--accent)}
+footer{display:flex;justify-content:space-between;gap:18px;padding:25px 0 0;font-size:11px;color:var(--muted)}
+body.dark{--site-background:#0b1220;--site-on-background:#f3f6ff;--surface:#17243a;--muted:#aab8d1;--line:#2b3b58}
+body.dark .nav-wrap{background:rgba(11,18,32,.94)}
+body.dark .section:nth-of-type(odd),body.dark .section:nth-of-type(even),body.dark .section#approach,body.dark .section#experience,body.dark .section#tools,body.dark .section#projects,body.dark .section#education,body.dark .section#certifications{background:#111d30}
+body.dark .skill-card,body.dark .step,body.dark .project{background:linear-gradient(145deg,#17243a,#1c3040);border-color:#2b3b58}
+body.dark .tag{background:#17243a;border-color:#34465d;color:#dce6f3}
+body.dark .tag:nth-child(3n+2),body.dark .tag:nth-child(3n){background:#1b2b3b;border-color:#34465d}
+body.dark .btn-secondary{background:#17243a}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:36px;padding:66px 0 58px}.hero-card{min-height:330px}.grid-3{grid-template-columns:1fr 1fr}.workflow{grid-template-columns:repeat(2,1fr)}.step:last-child{grid-column:span 2}.section-head{align-items:start;flex-direction:column}.contact-panel{grid-template-columns:1fr}}
+@media(max-width:600px){
+ nav{padding:13px 18px;flex-wrap:wrap}.menu-toggle{display:block}.nav-links{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 4px}.nav-links.open{display:flex}.nav-links a{padding:12px 4px;border-top:1px solid var(--line)}.nav-links .nav-cta{text-align:center;margin-top:8px;padding:12px}
+ main{padding:0 18px 45px}.hero{padding-top:54px}.hero-copy{font-size:15px}.grid-3,.project-grid{grid-template-columns:1fr}.skill-card{min-height:unset}.workflow{grid-template-columns:1fr}.step:last-child{grid-column:auto}.experience{grid-template-columns:1fr;gap:10px}.contact-panel{border-radius:20px}footer{flex-direction:column}.section{padding:58px 18px;margin:0 -18px}h1{font-size:clamp(40px,12vw,58px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="nav-wrap"><nav aria-label="Main navigation">
+  <a class="brand" href="#home"><span class="brand-mark">AS</span><span>Adarsh Singh</span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+  <div class="nav-links" id="nav-links"><a href="#expertise">Core Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's connect ↗</a></div>
+</nav></div>
+<main>
+<section class="hero" id="home">
+ <div>
+  <div class="eyebrow">Operations · Data Management · Documentation · Coordination</div>
+  <h1>Keeping information clear, organized, and <span>moving forward.</span></h1>
+  <p class="hero-copy">I’m Adarsh Kumar Singh, a Computer Science graduate with experience in data management, documentation, information verification, record maintenance, and coordination. I enjoy organizing information, supporting day-to-day operations, maintaining accurate records, and helping teams work efficiently.</p>
+  <div class="actions"><a class="btn btn-primary" href="#contact">Get in touch <span>↗</span></a><a class="btn btn-secondary" href="#experience">Explore my experience <span>↓</span></a><button class="btn btn-secondary" id="theme-toggle" type="button">Switch to dark mode ◐</button></div>
+ </div>
+ <aside class="hero-card" aria-label="Professional profile">
+  <div class="card-top"><span>Professional profile</span><span>01 / AKS</span></div>
+  <div><div class="card-avatar">AS</div><h2>Adarsh Kumar Singh</h2><p>Data Management | Back Office Operations | Documentation | Communication & Teamwork</p></div>
+  <div class="card-foot"><span class="pill">Attention to detail</span><span class="pill">Adaptability</span><span class="pill">Team coordination</span></div>
+ </aside>
+</section>
+
+<section class="section" id="expertise">
+ <div class="section-head"><div><div class="kicker">01 — What I bring</div><h2 class="section-title">Practical skills for back-office and operational support.</h2></div><p class="section-intro">A dependable foundation in organizing data, verifying information, maintaining documentation, preparing updates, and coordinating with teams.</p></div>
+ <div class="grid-3">
+  <article class="skill-card"><div class="number">01</div><h3>Data Management & Entry</h3><p>Organize, update, and maintain information and records with care and consistency.</p></article>
+  <article class="skill-card"><div class="number">02</div><h3>Information Verification</h3><p>Review details, compare information, and validate records for accuracy and completeness.</p></article>
+  <article class="skill-card"><div class="number">03</div><h3>Documentation & Reporting</h3><p>Prepare and maintain clear documents, reports, records, and progress updates.</p></article>
+  <article class="skill-card"><div class="number">04</div><h3>Record Maintenance</h3><p>Keep databases and records organized and ensure information remains accessible.</p></article>
+  <article class="skill-card"><div class="number">05</div><h3>Communication & Coordination</h3><p>Share updates, manage follow-ups, and coordinate information with internal teams.</p></article>
+  <article class="skill-card"><div class="number">06</div><h3>Task & Time Management</h3><p>Handle multiple activities, prioritize tasks, and work toward timely completion.</p></article>
+ </div>
+</section>
+
+<section class="section" id="approach">
+ <div class="section-head"><div><div class="kicker">02 — My approach</div><h2 class="section-title">Understand, organize, verify, and coordinate.</h2></div><p class="section-intro">I approach operational tasks methodically, pay attention to important details, maintain clear records, and communicate progress to support smooth execution.</p></div>
+ <div class="workflow">
+  <article class="step"><h3>Understand</h3><p>Clarify the task, requirements, and expected outcome.</p></article>
+  <article class="step"><h3>Collect</h3><p>Gather relevant information from records and appropriate sources.</p></article>
+  <article class="step"><h3>Organize</h3><p>Structure data and documentation so information is easy to review.</p></article>
+  <article class="step"><h3>Validate</h3><p>Check accuracy, completeness, and consistency of details.</p></article>
+  <article class="step"><h3>Coordinate</h3><p>Communicate updates, follow up, and support task completion.</p></article>
+ </div>
+</section>
+
+<section class="section" id="experience">
+ <div class="section-head"><div><div class="kicker">03 — Professional journey</div><h2 class="section-title">Experience in information management and business support.</h2></div><p class="section-intro">My professional experience has developed my capabilities in data verification, documentation, record maintenance, task tracking, and team coordination.</p></div>
+ <div class="experience"><div class="exp-date">Aug 2026 – Oct 2026<br>Gurgaon, India</div><div><div class="exp-role">Trainee US IT Recruiter</div><div class="exp-company">Zodiac Solutions</div><ul class="exp-list">
+  <li>Reviewed and organized candidate information, job requirements, and related records.</li>
+  <li>Verified and validated information, including skills, experience, location, and employment details.</li>
+  <li>Maintained accurate databases, candidate records, and documentation using recruitment platforms.</li>
+  <li>Managed data updates, submission records, follow-ups, and coordination activities.</li>
+  <li>Handled multiple operational tasks while maintaining accuracy and meeting deadlines.</li>
+ </ul></div></div>
+ <div class="experience"><div class="exp-date">Oct 2025 – Jan 2026<br>Noida, India</div><div><div class="exp-role">Business Analyst Trainee</div><div class="exp-company">Infera</div><ul class="exp-list">
+  <li>Collected, organized, and maintained business and project-related information.</li>
+  <li>Verified and validated data to ensure accuracy and consistency in records.</li>
+  <li>Prepared and maintained documentation, reports, and project updates.</li>
+  <li>Used MS Excel and MS Office to organize information and track activities.</li>
+  <li>Coordinated with internal teams to manage updates and support daily operations.</li>
+ </ul></div></div>
+</section>
+
+<section class="section" id="tools">
+ <div class="section-head"><div><div class="kicker">04 — Tools & capabilities</div><h2 class="section-title">A practical toolkit for accurate, organized work.</h2></div><p class="section-intro">My capabilities combine back-office operations, data handling, productivity tools, basic database knowledge, and professional communication.</p></div>
+ <div class="tags">
+  <span class="tag">Data Management</span><span class="tag">Data Entry</span><span class="tag">Record Maintenance</span><span class="tag">Information Verification</span><span class="tag">Data Validation</span><span class="tag">Documentation</span><span class="tag">Report Preparation</span><span class="tag">Data Organization</span><span class="tag">MS Excel</span><span class="tag">MS Word</span><span class="tag">MS PowerPoint</span><span class="tag">Outlook</span><span class="tag">SQL (Basic)</span><span class="tag">MySQL</span><span class="tag">Attention to Detail</span><span class="tag">Problem Solving</span><span class="tag">Time Management</span><span class="tag">Team Collaboration</span><span class="tag">Cross-functional Coordination</span>
+ </div>
+</section>
+
+<section class="section" id="projects">
+ <div class="section-head"><div><div class="kicker">05 — Projects</div><h2 class="section-title">Projects that reflect documentation and teamwork.</h2></div><p class="section-intro">My academic projects helped build practical experience in documentation, data management, testing, issue tracking, and collaboration.</p></div>
+ <div class="project-grid">
+  <article class="project"><div class="project-type">Team project · Web application</div><h3>BloodLink</h3><p>Supported documentation, data management, information organization, testing, and team coordination for a web-based blood donation management system.</p><div class="mini-tags"><span>Data Management</span><span>Documentation</span><span>Testing</span></div></article>
+  <article class="project"><div class="project-type">Technical project · System testing</div><h3>Face Attendance System with Anti-Spoofing</h3><p>Contributed to testing, documentation, issue tracking, and coordination for a face recognition-based attendance system.</p><div class="mini-tags"><span>Testing</span><span>Issue Tracking</span><span>Coordination</span></div></article>
+ </div>
+</section>
+
+<section class="section" id="education">
+ <div class="section-head"><div><div class="kicker">06 — Education</div><h2 class="section-title">A technical foundation and continuous-learning mindset.</h2></div><p class="section-intro">My Computer Science background supports analytical thinking, structured problem-solving, technical understanding, and learning new tools and processes.</p></div>
+ <div class="experience"><div class="exp-date">Oct 2021 – Jul 2025<br>Prayagraj, India</div><div><div class="exp-role">Bachelor of Technology</div><div class="exp-company">Computer Science and Engineering · United College of Engineering and Research</div></div></div>
+ <div class="experience"><div class="exp-date">Apr 2020 – Jun 2021<br>Prayagraj, India</div><div><div class="exp-role">Intermediate (PCM) · 83%</div><div class="exp-company">Shakun Vidya Niketan</div></div></div>
+ <div class="experience"><div class="exp-date">Apr 2018 – Jun 2019<br>Prayagraj, India</div><div><div class="exp-role">High School · 87%</div><div class="exp-company">Shakun Vidya Niketan</div></div></div>
+</section>
+
+<section class="section" id="certifications">
+ <div class="section-head"><div><div class="kicker">07 — Certifications</div><h2 class="section-title">Learning through practical training.</h2></div><p class="section-intro">Training and certifications that complement my academic foundation and professional development.</p></div>
+ <div class="tags"><span class="tag">Web Development Internship — Prodigy InfoTech</span><span class="tag">Android Application Development (Core Java) — NETCAMP</span><span class="tag">Network Management & Web Development — NETCAMP</span></div>
+</section>
+
+<section class="section" id="contact">
+ <div class="contact-panel"><div><div class="kicker" style="color:#586a6e">08 — Contact</div><h2>Let’s connect about the right opportunity.</h2><p>I’m interested in opportunities across back-office operations, operations support, data management, and coordination-focused roles where I can contribute, learn, and grow.</p></div>
+  <div class="contact-links">
+   <a class="contact-link" href="mailto:adarshkumarsingh8480@gmail.com"><span><strong>Email</strong><br>adarshkumarsingh8480@gmail.com</span><span>↗</span></a>
+   <a class="contact-link" href="tel:+919794048480"><span><strong>Phone</strong><br>+91 97940 48480</span><span>↗</span></a>
+   <a class="contact-link" href="https://www.linkedin.com/in/adarsh-kumar-singh-92b392224" target="_blank" rel="noopener noreferrer"><span><strong>LinkedIn</strong><br>View my LinkedIn profile</span><span>↗</span></a>
+  </div>
+ </div>
+</section>
+<footer><span>© <span id="year"></span> Adarsh Kumar Singh</span><span>Professional Portfolio · Built to grow with my career</span></footer>
+</main>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const toggle=document.getElementById('theme-toggle');
+toggle.addEventListener('click',()=>{
+ const dark=document.body.classList.toggle('dark');
+ toggle.textContent=dark?'Switch to light mode ◐':'Switch to dark mode ◐';
+});
+const menuButton=document.getElementById('menu-toggle');
+const navLinks=document.getElementById('nav-links');
+menuButton.addEventListener('click',()=>{
+ const open=navLinks.classList.toggle('open');
+ menuButton.setAttribute('aria-expanded',String(open));
+ menuButton.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');
+ menuButton.textContent=open?'✕':'☰';
+});
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+ navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');
+ menuButton.setAttribute('aria-label','Open navigation menu');menuButton.textContent='☰';
+}));
+</script>
+</body>
+</html>
